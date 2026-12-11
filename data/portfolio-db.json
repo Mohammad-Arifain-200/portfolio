@@ -1,0 +1,768 @@
+{
+  "profile": {
+    "brandName": "Arifain.",
+    "fullName": "Mohammad Arifain Baher Nayem",
+    "roleHeadline": "Full Stack Developer | Next.js, React, TypeScript & Node.js Engineer",
+    "heroSummary": "Building scalable, AI-driven full-stack web applications using React.js, Next.js, TypeScript, Express, and MongoDB — powered by modern AI workflows.",
+    "avatarPath": "/assets/aistudio/profile_portrait.png",
+    "cvPdfPath": "/assets/aistudio/Mohammad_Arifain_Baher_Nayem_Full_Stack_CV_9de51e94.pdf",
+    "cvDownloadName": "Mohammad_Arifain_Baher_Nayem_Full_Stack_CV.pdf",
+    "aboutParagraph": "Computer Science and Engineering student at North South University with hands-on experience developing responsive web applications using React.js, Next.js, TypeScript, and Tailwind CSS. Familiar with REST API integration, authentication flows, MongoDB, and browser storage through practical projects.",
+    "careerGoals": "Focused on architecting resilient full-stack systems with clean code standards, role-based access control, and OWASP security best practices.",
+    "githubUrl": "https://github.com/Mohammad-Arifain-200",
+    "linkedinUrl": "https://www.linkedin.com/in/arifain-baher-aaa412225/",
+    "githubUsername": "Mohammad-Arifain-200",
+    "email": "mohammadarifinbaher530@gmail.com",
+    "phone": "01951472136",
+    "location": "Dhaka, Bangladesh",
+    "availabilityBadge": "Available for Full-Stack Roles & Freelance Projects",
+    "stats": {
+      "expectedGraduation": "2027",
+      "internshipsCompleted": "0"
+    },
+    "education": {
+      "degree": "BSc (Hons) in Computer Science & Engineering",
+      "institution": "North South University",
+      "department": "Computer Science and Engineering",
+      "location": "Dhaka, Bangladesh",
+      "expected": "Expected 2027",
+      "status": "In Progress",
+      "hscTitle": "Higher Secondary Certificate (HSC)",
+      "hscInstitution": "Ibn Taimiya School and College, Cumilla",
+      "hscYear": "2020",
+      "description": "Currently pursuing a Bachelor of Science in Computer Science and Engineering with a focus on full-stack web development, software engineering, and cybersecurity. The program combines core computer science fundamentals with practical hands-on engineering projects and secure coding practices.",
+      "keyAreasLeft": [
+        "Software Engineering",
+        "Web Development",
+        "Computer Networks",
+        "Project Management"
+      ],
+      "keyAreasRight": [
+        "Database Systems",
+        "Artificial Intelligence",
+        "Cyber Security & Cryptography"
+      ],
+      "securityFocus": "Developing secure, AI-driven full-stack web applications with robust authentication, role-based access control, and web security best practices (OWASP standards)."
+    },
+    "experience": {
+      "title": "Independent Web Development",
+      "subtitle": "Personal & Academic Projects",
+      "period": "2024 – Present",
+      "location": "Dhaka, Bangladesh",
+      "description": "Built multiple responsive web applications using React.js, Next.js, TypeScript, and Tailwind CSS, focusing on clean UI, REST API integration, authentication flows, and browser storage.",
+      "highlights": [
+        "Responsive Web Development with React.js, Next.js & Tailwind CSS",
+        "REST API Integration & Client-Side State Management",
+        "Authentication Flows (Better Auth, JWT, OAuth, RBAC)",
+        "Filtering, Sorting, Form Handling & Toast Notifications",
+        "Reusable UI Component Architecture",
+        "Git, GitHub, Vite & Vercel Deployment Workflows"
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ]
+    },
+    "strengths": [
+      "Problem Solving",
+      "Research Skills",
+      "Team Collaboration",
+      "Project Management",
+      "Fast Learning",
+      "AI-Driven Workflow",
+      "Clean Code Architecture"
+    ],
+    "researchPapers": [],
+    "showAboutSection": true,
+    "showEducationSection": true,
+    "showExperienceSection": true,
+    "showProjectsSection": true,
+    "showSkillsSection": true,
+    "showContactSection": true
+  },
+  "projects": [
+    {
+      "id": "gh-1490324275",
+      "name": "BookNook",
+      "title": "BookNook",
+      "description": "Repository BookNook synced automatically from GitHub.",
+      "category": "Full Stack",
+      "language": "TypeScript",
+      "topics": [],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/BookNook",
+      "liveUrl": "https://book-nook-wheat.vercel.app",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "autoSynced": true,
+      "categoryLocked": false,
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-10T18:14:50Z",
+      "isEmptyRepo": false,
+      "order": 0,
+      "repoUpdatedAt": "2026-12-10T18:14:50Z",
+      "createdAt": "2026-12-09T18:54:32Z",
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "gh-1490048194",
+      "name": "portfolio-public",
+      "title": "portfolio public",
+      "description": "Repository portfolio public synced automatically from GitHub.",
+      "category": "Full Stack",
+      "language": "TypeScript",
+      "topics": [],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/portfolio-public",
+      "liveUrl": "https://portfolio-public-black.vercel.app",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": false,
+      "autoSynced": true,
+      "categoryLocked": false,
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-10T16:49:46Z",
+      "isEmptyRepo": false,
+      "order": 999,
+      "repoUpdatedAt": "2026-12-10T16:49:46Z",
+      "createdAt": "2026-12-09T14:59:36Z",
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-railway-client",
+      "name": "Railway-Client-",
+      "title": "Railway Client",
+      "description": "Frontend client for Bangladesh Railway ticketing, intermediate segment fares, live train tracking, and role-separated Admin & Staff portals (React, TypeScript, Vite, Tailwind CSS).",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [
+        "react",
+        "typescript",
+        "vite",
+        "tailwindcss",
+        "railway"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Railway-Client-",
+      "liveUrl": "https://railway-client.vercel.app/",
+      "imageUrl": "/src/assets/images/project_railway_1796826486170.jpg",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": true,
+      "isVisible": true,
+      "order": 1,
+      "repoUpdatedAt": "2026-12-07T19:01:15Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-07T19:01:15Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-railway-server",
+      "name": "Railway-server-",
+      "title": "Railway Server API",
+      "description": "Backend REST API for Bangladesh Railway ticketing, intermediate segment fare validation, PNR & refunds, RBAC portals, and MongoDB persistence (Express, TypeScript, Mongoose, Zod, Vercel).",
+      "category": "Backend",
+      "language": "TypeScript",
+      "topics": [
+        "nodejs",
+        "express",
+        "typescript",
+        "mongodb",
+        "mongoose",
+        "zod"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Railway-server-",
+      "liveUrl": "https://railway-server-three.vercel.app",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": true,
+      "isVisible": true,
+      "order": 2,
+      "repoUpdatedAt": "2026-12-07T18:48:59Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-07T18:48:59Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-pizzahub-client",
+      "name": "pizzahub-client",
+      "title": "PizzaHub Client",
+      "description": "React, TypeScript & Vite frontend for PizzaHub pizza marketplace with role-based dashboards (customer, vendor, admin), search & sorting, Stripe checkout, and Google OAuth.",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [
+        "react",
+        "typescript",
+        "vite",
+        "stripe",
+        "oauth"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/pizzahub-client",
+      "liveUrl": "https://pizzahub-client-eosin.vercel.app/",
+      "imageUrl": "/src/assets/images/project_pizzahub_1796826486351.jpg",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": true,
+      "isVisible": true,
+      "order": 3,
+      "repoUpdatedAt": "2026-12-06T19:21:04Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-06T19:21:04Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-pizzahub-server",
+      "name": "Pizzahub-server",
+      "title": "PizzaHub Server API",
+      "description": "Role-based PizzaHub backend API built with Node.js, Express, TypeScript, and MongoDB. Features JWT & Better Auth RBAC, Stripe subscriptions, menu moderation, order workflows, and Vercel deployment.",
+      "category": "Backend",
+      "language": "TypeScript",
+      "topics": [
+        "express",
+        "mongodb",
+        "jwt",
+        "better-auth",
+        "stripe"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Pizzahub-server",
+      "liveUrl": "https://pizzahub-server-pi.vercel.app",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": true,
+      "isVisible": true,
+      "order": 4,
+      "repoUpdatedAt": "2026-12-06T19:09:42Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-12-06T19:09:42Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-pothik",
+      "name": "pothik-bangladesh-travel",
+      "title": "Pothik Bangladesh Travel",
+      "description": "Responsive Bangladesh travel showcase and itinerary discovery application built with TypeScript and Tailwind CSS.",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [
+        "typescript",
+        "react",
+        "travel"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/pothik-bangladesh-travel",
+      "liveUrl": "https://pothik-bangladesh-travel.vercel.app/",
+      "imageUrl": "/assets/projects/pothik.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 8,
+      "repoUpdatedAt": "2026-11-28T16:35:29Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-11-28T16:35:29Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-uddomi-server",
+      "name": "uddomi--server-",
+      "title": "Uddomi Server",
+      "description": "Backend REST API server for Uddomi built with Node.js, Express, TypeScript, and MongoDB.",
+      "category": "Backend",
+      "language": "TypeScript",
+      "topics": [
+        "nodejs",
+        "express",
+        "typescript",
+        "mongodb"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/uddomi--server-",
+      "liveUrl": "https://uddomi-server.vercel.app/",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 7,
+      "repoUpdatedAt": "2026-11-26T19:38:18Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-11-26T19:38:18Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-uddomi-client",
+      "name": "uddomi--client-",
+      "title": "Uddomi Client",
+      "description": "Frontend web application for Uddomi built with TypeScript, React, and modern responsive UI patterns.",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [
+        "react",
+        "typescript"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/uddomi--client-",
+      "liveUrl": "https://uddomi-client.vercel.app/",
+      "imageUrl": "/assets/projects/uddomi-client.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 6,
+      "repoUpdatedAt": "2026-11-26T19:35:47Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-11-26T19:35:47Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-devconf",
+      "name": "2026-DEVCONF",
+      "title": "2026 DevConf Showcase",
+      "description": "Developer conference landing page and schedule showcase built with modern responsive CSS and web components.",
+      "category": "UI/UX Design",
+      "language": "CSS",
+      "topics": [
+        "css",
+        "ui-design",
+        "landing-page"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/2026-DEVCONF",
+      "liveUrl": "https://2026-devconf.vercel.app/",
+      "imageUrl": "/assets/projects/devconf.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 11,
+      "repoUpdatedAt": "2026-10-10T08:06:00Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-10-10T08:06:00Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-bazardor",
+      "name": "BazarDor",
+      "title": "BazarDor (বাজার দর)",
+      "description": "Bilingual grocery price tracking platform to explore products, compare market prices, and track price changes. Built with Next.js, TypeScript, and MongoDB.",
+      "category": "Full Stack",
+      "language": "TypeScript",
+      "topics": [
+        "nextjs",
+        "typescript",
+        "mongodb",
+        "tailwindcss"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/BazarDor",
+      "liveUrl": "https://bazar-dor-eight-flax.vercel.app/",
+      "imageUrl": "/src/assets/images/project_bazardor_1796826488253.jpg",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": true,
+      "isVisible": true,
+      "order": 5,
+      "repoUpdatedAt": "2026-10-09T14:33:11Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-10-09T14:33:11Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "gh-1355690758",
+      "name": "Mohammad-arifain-200",
+      "title": "Mohammad arifain 200",
+      "description": "Repository Mohammad arifain 200 synced automatically from GitHub.",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Mohammad-arifain-200",
+      "liveUrl": "",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": false,
+      "autoSynced": true,
+      "categoryLocked": false,
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-10-07T14:25:16Z",
+      "isEmptyRepo": false,
+      "order": 999,
+      "repoUpdatedAt": "2026-10-07T14:25:16Z",
+      "createdAt": "2026-09-03T08:07:41Z",
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "gh-1399087585",
+      "name": "Hope-for-the-humanity",
+      "title": "Hope for the humanity",
+      "description": "Repository Hope for the humanity synced automatically from GitHub.",
+      "category": "Frontend",
+      "language": "RouterOS Script",
+      "topics": [],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Hope-for-the-humanity",
+      "liveUrl": "https://hope-for-the-humanity-gsp1-rose.vercel.app",
+      "imageUrl": "",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "autoSynced": true,
+      "categoryLocked": false,
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-10-01T05:56:40Z",
+      "isEmptyRepo": false,
+      "order": -3,
+      "repoUpdatedAt": "2026-10-01T05:56:40Z",
+      "createdAt": "2026-10-01T04:23:50Z",
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-mind-game",
+      "name": "Mind-Game-",
+      "title": "Mind Game",
+      "description": "Interactive browser-based memory and pattern mind game built with JavaScript.",
+      "category": "Frontend",
+      "language": "JavaScript",
+      "topics": [
+        "javascript",
+        "game",
+        "interactive-ui"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/Mind-Game-",
+      "liveUrl": "https://mind-game-project.vercel.app/",
+      "imageUrl": "/assets/projects/mind-game.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 12,
+      "repoUpdatedAt": "2026-09-29T16:16:29Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-09-29T16:16:29Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-calculator",
+      "name": "calculator-",
+      "title": "Calculator App",
+      "description": "A simple and responsive calculator web application built with HTML, CSS, and Vanilla JavaScript.",
+      "category": "Frontend",
+      "language": "JavaScript",
+      "topics": [
+        "html",
+        "css",
+        "javascript"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/calculator-",
+      "liveUrl": "https://calculator-lyart-phi-90.vercel.app/",
+      "imageUrl": "/assets/projects/calculator.png",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 13,
+      "repoUpdatedAt": "2026-09-29T14:22:12Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-09-29T14:22:12Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-fitlog",
+      "name": "fitlog-health-fitness",
+      "title": "FitLog Health & Fitness",
+      "description": "A modern fitness tracking web application to manage workouts, track progress, and maintain a healthy lifestyle.",
+      "category": "Frontend",
+      "language": "JavaScript",
+      "topics": [
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "fitness"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/fitlog-health-fitness",
+      "liveUrl": "https://fitlog-health-fitness-t7ut.vercel.app/",
+      "imageUrl": "/assets/projects/fitlog.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 10,
+      "repoUpdatedAt": "2026-09-26T05:51:56Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-09-26T05:51:56Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    },
+    {
+      "id": "proj-devstack",
+      "name": "DevStack",
+      "title": "DevStack",
+      "description": "A responsive React application for exploring technologies and building a personal developer stack.",
+      "category": "Frontend",
+      "language": "TypeScript",
+      "topics": [
+        "react",
+        "typescript",
+        "tailwindcss"
+      ],
+      "githubUrl": "https://github.com/Mohammad-Arifain-200/DevStack",
+      "liveUrl": "https://dev-stack-sigma-flame.vercel.app/",
+      "imageUrl": "/assets/projects/devstack.webp",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "archived": false,
+      "featured": false,
+      "isVisible": true,
+      "order": 9,
+      "repoUpdatedAt": "2026-09-12T18:15:01Z",
+      "classifierVersion": 2,
+      "inspectedPushedAt": "2026-09-12T18:15:01Z",
+      "isEmptyRepo": false,
+      "updatedAt": "2026-12-11T06:51:36.486Z"
+    }
+  ],
+  "deletedRepoNames": [],
+  "skills": [
+    {
+      "id": "skill-lang",
+      "category": "Programming Languages",
+      "iconName": "code",
+      "items": [
+        {
+          "name": "JavaScript (ES6+)",
+          "slug": "javascript"
+        },
+        {
+          "name": "TypeScript",
+          "slug": "typescript"
+        },
+        {
+          "name": "HTML5",
+          "slug": "html5"
+        },
+        {
+          "name": "CSS3",
+          "slug": "css3"
+        }
+      ],
+      "isVisible": true,
+      "order": 1
+    },
+    {
+      "id": "skill-frontend",
+      "category": "Frontend Development",
+      "iconName": "layout",
+      "items": [
+        {
+          "name": "React.js",
+          "slug": "react"
+        },
+        {
+          "name": "Next.js",
+          "slug": "nextdotjs"
+        },
+        {
+          "name": "Tailwind CSS",
+          "slug": "tailwindcss"
+        },
+        {
+          "name": "ShadCN",
+          "slug": "shadcnui"
+        },
+        {
+          "name": "Hero UI",
+          "slug": ""
+        },
+        {
+          "name": "Responsive UI & Grid",
+          "slug": ""
+        }
+      ],
+      "isVisible": true,
+      "order": 2
+    },
+    {
+      "id": "skill-backend",
+      "category": "Backend & Databases",
+      "iconName": "database",
+      "items": [
+        {
+          "name": "Node.js",
+          "slug": "nodedotjs"
+        },
+        {
+          "name": "Express.js",
+          "slug": "express"
+        },
+        {
+          "name": "REST APIs",
+          "slug": ""
+        },
+        {
+          "name": "MongoDB",
+          "slug": "mongodb"
+        },
+        {
+          "name": "Mongoose (ODM)",
+          "slug": ""
+        }
+      ],
+      "isVisible": true,
+      "order": 3
+    },
+    {
+      "id": "skill-security",
+      "category": "Authentication & Security",
+      "iconName": "server",
+      "items": [
+        {
+          "name": "Better Auth",
+          "slug": ""
+        },
+        {
+          "name": "JWT & OAuth",
+          "slug": ""
+        },
+        {
+          "name": "Role-Based Access Control (RBAC)",
+          "slug": ""
+        },
+        {
+          "name": "Cyber Security & Ethical Hacking",
+          "slug": ""
+        }
+      ],
+      "isVisible": true,
+      "order": 4
+    },
+    {
+      "id": "skill-tools",
+      "category": "Tools & Deployment",
+      "iconName": "wrench",
+      "items": [
+        {
+          "name": "Git",
+          "slug": "git"
+        },
+        {
+          "name": "GitHub",
+          "slug": "github"
+        },
+        {
+          "name": "VS Code",
+          "slug": ""
+        },
+        {
+          "name": "Vercel",
+          "slug": "vercel"
+        },
+        {
+          "name": "Netlify",
+          "slug": "netlify"
+        },
+        {
+          "name": "Render",
+          "slug": "render"
+        },
+        {
+          "name": "Railway",
+          "slug": "railway"
+        }
+      ],
+      "isVisible": true,
+      "order": 5
+    },
+    {
+      "id": "skill-ai",
+      "category": "AI, UI & Payments",
+      "iconName": "cubes",
+      "items": [
+        {
+          "name": "AI API Integration",
+          "slug": ""
+        },
+        {
+          "name": "Prompt Engineering",
+          "slug": ""
+        },
+        {
+          "name": "Cursor & Ollama",
+          "slug": ""
+        },
+        {
+          "name": "Figma",
+          "slug": "figma"
+        },
+        {
+          "name": "Stripe / SSLCommerz",
+          "slug": ""
+        }
+      ],
+      "isVisible": true,
+      "order": 6
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-awcp",
+      "title": "Arena Web Certified Professional (AWCP) — Cyber Security & Ethical Hacking",
+      "issuer": "Arena Web Security (AWS)",
+      "issuedDate": "06-03-2026",
+      "verificationNo": "A58W0302S039",
+      "headOfDepartment": "Tanjim Al Fahim",
+      "description": "Awarded for the successful completion of the Arena Web Certified Professional (AWCP) Program in Cyber Security & Ethical Hacking.",
+      "imagePath": "/assets/aistudio/mohammadarifinbaher530gmail.com_page-0001_4b4124cd.jpg",
+      "tags": [
+        "Cyber Security",
+        "Ethical Hacking",
+        "AWCP",
+        "Arena Web Security"
+      ],
+      "isVisible": true,
+      "order": 1
+    }
+  ],
+  "messages": [],
+  "media": {},
+  "githubSync": {
+    "username": "Mohammad-Arifain-200",
+    "lastSyncedAt": "2026-12-11T06:51:39.586Z",
+    "totalRepos": 17,
+    "autoSyncEnabled": true,
+    "syncError": null
+  }
+}
